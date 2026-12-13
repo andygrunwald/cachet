@@ -1,3 +1,8 @@
+> [!WARNING]
+> **This repository is archived (December 2026).**
+> It has not been actively developed for several years and I no longer use or maintain it.
+> The code stays available for reference; feel free to fork it if you want to continue the work.
+
 # cachet
 
 [![GoDoc](https://godoc.org/github.com/andygrunwald/cachet?status.svg)](https://godoc.org/github.com/andygrunwald/cachet)
